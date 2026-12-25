@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       DES Latest Video Showcase
- * Plugin URI:        https://github.com/ihalilduran-arch/des-latest-video-showcase
+ * Plugin URI:        https://github.com/ibrahimhd27/des-latest-video-showcase
  * Description:       Shows the newest videos of your YouTube channels and keeps them up to date by itself, without an API key. Can also move one category out of the main blog feed into its own showcase list.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            DES
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DLVS_VERSION', '1.0.0' );
+define( 'DLVS_VERSION', '1.0.1' );
 define( 'DLVS_FILE', __FILE__ );
 define( 'DLVS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'DLVS_URL', plugin_dir_url( __FILE__ ) );

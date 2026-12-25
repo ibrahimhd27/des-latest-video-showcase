@@ -1,10 +1,10 @@
 === DES Latest Video Showcase ===
-Contributors: ihalilduran-arch
+Contributors: ibrahimhd27
 Tags: youtube, video, channel, shorts, category
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,6 +71,9 @@ Your theme probably lists them with its own query, for example in a slider. The 
 It uses the separate lists that YouTube keeps for each channel. They are not officially documented. If they stop working, the plugin falls back to the general list, which holds only the 15 newest uploads.
 
 == Changelog ==
+
+= 1.0.1 =
+* Updated the links to the new GitHub address. No other changes.
 
 = 1.0.0 =
 * First version.
