@@ -1,0 +1,324 @@
+msgid ""
+msgstr "Project-Id-Version: DES Latest Video Showcase 1.0.0\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: des-latest-video-showcase\n"
+
+#: includes/admin.php:17
+msgid "Video Showcase"
+msgstr "Video Vitrini"
+
+#: includes/admin.php:34
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/admin.php:50
+msgid "You are not allowed to change these settings."
+msgstr "Bu ayarları değiştirme yetkiniz yok."
+
+#: includes/admin.php:81
+msgid "%s is already in the list."
+msgstr "%s zaten listede."
+
+#: includes/admin.php:88
+msgid "%s was added."
+msgstr "%s eklendi."
+
+#: includes/admin.php:109
+msgid "The channel was removed."
+msgstr "Kanal kaldırıldı."
+
+#: includes/admin.php:118
+msgid "All channels were checked."
+msgstr "Bütün kanallar kontrol edildi."
+
+#: includes/admin.php:120
+msgid "YouTube did not answer for every channel. The last known videos stay on your site and the plugin tries again in an hour."
+msgstr "YouTube her kanal için yanıt vermedi. Son bilinen videolar sitenizde kalır, eklenti bir saat sonra yeniden dener."
+
+#: includes/admin.php:136
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+#: includes/admin.php:168
+msgid "YouTube channels"
+msgstr "YouTube kanalları"
+
+#: includes/admin.php:170
+msgid "Channel name or address"
+msgstr "Kanal adı ya da adresi"
+
+#: includes/admin.php:172
+msgid "Add channel"
+msgstr "Kanal ekle"
+
+#: includes/admin.php:174
+msgid "You do not need an API key."
+msgstr "API anahtarı gerekmez."
+
+#: includes/admin.php:179 includes/blocks.php:93
+msgid "Channel"
+msgstr "Kanal"
+
+#: includes/admin.php:180
+msgid "Newest full video"
+msgstr "En yeni uzun video"
+
+#: includes/admin.php:181
+msgid "Last check"
+msgstr "Son kontrol"
+
+#: includes/admin.php:182 includes/admin.php:214
+msgid "Remove"
+msgstr "Kaldır"
+
+#: includes/admin.php:197
+msgid "No full video found"
+msgstr "Uzun video bulunamadı"
+
+#: includes/admin.php:201
+msgid "Not checked yet"
+msgstr "Henüz kontrol edilmedi"
+
+#: includes/admin.php:205
+msgid "YouTube did not answer"
+msgstr "YouTube yanıt vermedi"
+
+#: includes/admin.php:206
+msgid "Up to date"
+msgstr "Güncel"
+
+#: includes/admin.php:214
+msgid "Remove %s"
+msgstr "%s kanalını kaldır"
+
+#: includes/admin.php:223
+msgid "Check now"
+msgstr "Şimdi kontrol et"
+
+#: includes/admin.php:229
+msgid "Next automatic check: %s. It runs with the first visit after this time."
+msgstr "Sonraki otomatik kontrol: %s. Bu saatten sonraki ilk ziyaretle çalışır."
+
+#: includes/admin.php:236
+msgid "Automatic check"
+msgstr "Otomatik kontrol"
+
+#: includes/admin.php:239
+msgid "How often"
+msgstr "Ne sıklıkla"
+
+#: includes/admin.php:243
+msgid "Once a day"
+msgstr "Günde bir kez"
+
+#: includes/admin.php:244
+msgid "Twice a day"
+msgstr "Günde iki kez"
+
+#: includes/admin.php:245
+msgid "Every hour"
+msgstr "Her saat"
+
+#: includes/admin.php:254
+msgid "Time of day"
+msgstr "Saat"
+
+#: includes/admin.php:262
+msgid "Choose a time after your usual upload time."
+msgstr "Videoları genelde yüklediğiniz saatten sonrasını seçin."
+
+#: includes/admin.php:266
+msgid "Category showcase"
+msgstr "Kategori vitrini"
+
+#: includes/admin.php:269 includes/blocks.php:101
+msgid "Category"
+msgstr "Kategori"
+
+#: includes/admin.php:277
+msgid "Not used"
+msgstr "Kullanma"
+
+#: includes/admin.php:285
+msgid "Do not list these posts in the main blog feed"
+msgstr "Bu yazıları ana akışta listeleme"
+
+#: includes/admin.php:286
+msgid "The posts stay published. In most themes sliders and featured areas still show them, and so do the category page, search and RSS. A post that is also in another category leaves the feed too."
+msgstr "Yazılar yayında kalır. Çoğu temada manşet ve öne çıkanlar onları göstermeye devam eder; kategori sayfası, arama ve RSS de öyle. Başka bir kategoride de olan yazı ana akıştan yine çıkar."
+
+#: includes/admin.php:291
+msgid "Colors"
+msgstr "Renkler"
+
+#: includes/admin.php:293
+msgid "Play button and beads"
+msgstr "Oynat düğmesi ve taneler"
+
+#: includes/admin.php:294
+msgid "Newest post and pointer"
+msgstr "En yeni yazı ve üzerine gelince"
+
+#: includes/admin.php:296
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: includes/admin.php:299
+msgid "Put it on your site"
+msgstr "Sitenize yerleştirin"
+
+#: includes/admin.php:300
+msgid "In the editor or under Appearance → Widgets, add the block \"Latest channel videos\" or \"Category showcase\". Where blocks are not available, use these shortcodes:"
+msgstr "Düzenleyicide ya da Görünüm → Bileşenler bölümünde \"Kanalın son videoları\" ya da \"Kategori vitrini\" bloğunu ekleyin. Blok kullanılamayan yerlerde şu kısa kodları kullanın:"
+
+#: includes/blocks.php:67
+msgid "All channels together"
+msgstr "Bütün kanallar birlikte"
+
+#: includes/blocks.php:79
+msgid "The category in the settings"
+msgstr "Ayarlardaki kategori"
+
+#: includes/blocks.php:92
+msgid "Showcase settings"
+msgstr "Vitrin ayarları"
+
+#: includes/blocks.php:94
+msgid "Which videos"
+msgstr "Hangi videolar"
+
+#: includes/blocks.php:95
+msgid "Full videos"
+msgstr "Uzun videolar"
+
+#: includes/blocks.php:96
+msgid "Shorts"
+msgstr "Shorts"
+
+#: includes/blocks.php:97
+msgid "Everything"
+msgstr "Hepsi"
+
+#: includes/blocks.php:98
+msgid "How many"
+msgstr "Kaç tane"
+
+#: includes/blocks.php:99
+msgid "Show the title"
+msgstr "Başlığı göster"
+
+#: includes/blocks.php:100
+msgid "Show the channel and date"
+msgstr "Kanalı ve tarihi göster"
+
+#: includes/blocks.php:102
+msgid "Heading"
+msgstr "Başlık"
+
+#: includes/blocks.php:103
+msgid "Look"
+msgstr "Görünüm"
+
+#: includes/blocks.php:104
+msgid "String of beads"
+msgstr "Tesbih dizisi"
+
+#: includes/blocks.php:105
+msgid "Plain list"
+msgstr "Sade liste"
+
+#: includes/blocks.php:106
+msgid "Show the \"See all\" link"
+msgstr "\"Tümünü gör\" bağlantısını göster"
+
+#: includes/blocks.php:166 includes/render.php:105
+msgid "Choose a category for the showcase."
+msgstr "Vitrin için bir kategori seçin."
+
+#: includes/render.php:30
+msgid "Open settings"
+msgstr "Ayarları aç"
+
+#: includes/render.php:67
+msgid "There is no video to show here yet. Add a channel or check it now."
+msgstr "Burada gösterilecek video henüz yok. Bir kanal ekleyin ya da şimdi kontrol edin."
+
+#: includes/render.php:77
+msgid "Play video: %s"
+msgstr "Videoyu oynat: %s"
+
+#: includes/render.php:116
+msgid "The chosen category has no published posts yet."
+msgstr "Seçilen kategoride henüz yayınlanmış yazı yok."
+
+#: includes/render.php:145
+msgid "See all"
+msgstr "Tümünü gör"
+
+#: includes/youtube.php:77
+msgid "This does not look like a YouTube channel. Write it like @channelname or paste the address of the channel page."
+msgstr "Bu bir YouTube kanalına benzemiyor. @kanaladi biçiminde yazın ya da kanal sayfasının adresini yapıştırın."
+
+#: includes/youtube.php:82
+msgid "YouTube did not return a channel with this name. Check the spelling and try again."
+msgstr "YouTube bu adda bir kanal bulamadı. Yazımı denetleyip yeniden deneyin."
+
+#: includes/youtube.php:86
+msgid "The channel page opened, but its ID could not be read. Try again with the channel ID, which starts with UC."
+msgstr "Kanal sayfası açıldı ama kimliği okunamadı. UC ile başlayan kanal kimliğiyle yeniden deneyin."
+
+#: includes/youtube.php:93
+msgid "YouTube did not return a video list for this channel. Try again in a few minutes."
+msgstr "YouTube bu kanalın video listesini vermedi. Birkaç dakika sonra yeniden deneyin."
+
+#: des-latest-video-showcase.php
+msgid "Shows the newest videos of your YouTube channels and keeps them up to date by itself, without an API key. Can also move one category out of the main blog feed into its own showcase list."
+msgstr "YouTube kanallarınızın en yeni videolarını gösterir ve kendiliğinden günceller; API anahtarı gerekmez. İsterseniz bir kategoriyi ana akıştan çıkarıp kendi vitrininde listeler."
+
+#: blocks/showcase/block.json
+msgctxt "block title"
+msgid "Category showcase"
+msgstr "Kategori vitrini"
+
+#: blocks/showcase/block.json
+msgctxt "block description"
+msgid "The newest posts of one category, with the latest one on top."
+msgstr "Bir kategorinin en yeni yazıları; en yenisi en üstte."
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "category"
+msgstr "kategori"
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr "yazılar"
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "showcase"
+msgstr "vitrin"
+
+#: blocks/videos/block.json
+msgctxt "block title"
+msgid "Latest channel videos"
+msgstr "Kanalın son videoları"
+
+#: blocks/videos/block.json
+msgctxt "block description"
+msgid "The newest videos of your YouTube channels. Updates by itself."
+msgstr "YouTube kanallarınızın en yeni videoları. Kendiliğinden güncellenir."
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "youtube"
+msgstr "youtube"
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr "video"
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "channel"
+msgstr "kanal"

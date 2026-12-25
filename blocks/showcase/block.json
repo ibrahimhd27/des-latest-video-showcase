@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dlvs/showcase",
+	"title": "Category showcase",
+	"category": "widgets",
+	"icon": "list-view",
+	"description": "The newest posts of one category, with the latest one on top.",
+	"keywords": [ "category", "posts", "showcase" ],
+	"textdomain": "des-latest-video-showcase",
+	"attributes": {
+		"category": { "type": "integer", "default": 0 },
+		"count": { "type": "integer", "default": 5 },
+		"look": { "type": "string", "enum": [ "beads", "plain" ], "default": "beads" },
+		"heading": { "type": "string", "default": "" },
+		"more": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false },
+	"editorScript": "dlvs-editor",
+	"style": "dlvs-front"
+}

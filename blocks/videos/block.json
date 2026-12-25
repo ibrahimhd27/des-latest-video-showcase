@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dlvs/videos",
+	"title": "Latest channel videos",
+	"category": "embed",
+	"icon": "video-alt3",
+	"description": "The newest videos of your YouTube channels. Updates by itself.",
+	"keywords": [ "youtube", "video", "channel" ],
+	"textdomain": "des-latest-video-showcase",
+	"attributes": {
+		"channel": { "type": "string", "default": "" },
+		"type": { "type": "string", "enum": [ "long", "shorts", "all" ], "default": "long" },
+		"count": { "type": "integer", "default": 1 },
+		"title": { "type": "boolean", "default": true },
+		"date": { "type": "boolean", "default": false }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "dlvs-editor",
+	"style": "dlvs-front",
+	"viewScript": "dlvs-front"
+}

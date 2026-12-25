@@ -1,0 +1,324 @@
+msgid ""
+msgstr "Project-Id-Version: DES Latest Video Showcase 1.0.0\nLanguage: \nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: des-latest-video-showcase\n"
+
+#: includes/admin.php:17
+msgid "Video Showcase"
+msgstr ""
+
+#: includes/admin.php:34
+msgid "Settings"
+msgstr ""
+
+#: includes/admin.php:50
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/admin.php:81
+msgid "%s is already in the list."
+msgstr ""
+
+#: includes/admin.php:88
+msgid "%s was added."
+msgstr ""
+
+#: includes/admin.php:109
+msgid "The channel was removed."
+msgstr ""
+
+#: includes/admin.php:118
+msgid "All channels were checked."
+msgstr ""
+
+#: includes/admin.php:120
+msgid "YouTube did not answer for every channel. The last known videos stay on your site and the plugin tries again in an hour."
+msgstr ""
+
+#: includes/admin.php:136
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin.php:168
+msgid "YouTube channels"
+msgstr ""
+
+#: includes/admin.php:170
+msgid "Channel name or address"
+msgstr ""
+
+#: includes/admin.php:172
+msgid "Add channel"
+msgstr ""
+
+#: includes/admin.php:174
+msgid "You do not need an API key."
+msgstr ""
+
+#: includes/admin.php:179 includes/blocks.php:93
+msgid "Channel"
+msgstr ""
+
+#: includes/admin.php:180
+msgid "Newest full video"
+msgstr ""
+
+#: includes/admin.php:181
+msgid "Last check"
+msgstr ""
+
+#: includes/admin.php:182 includes/admin.php:214
+msgid "Remove"
+msgstr ""
+
+#: includes/admin.php:197
+msgid "No full video found"
+msgstr ""
+
+#: includes/admin.php:201
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/admin.php:205
+msgid "YouTube did not answer"
+msgstr ""
+
+#: includes/admin.php:206
+msgid "Up to date"
+msgstr ""
+
+#: includes/admin.php:214
+msgid "Remove %s"
+msgstr ""
+
+#: includes/admin.php:223
+msgid "Check now"
+msgstr ""
+
+#: includes/admin.php:229
+msgid "Next automatic check: %s. It runs with the first visit after this time."
+msgstr ""
+
+#: includes/admin.php:236
+msgid "Automatic check"
+msgstr ""
+
+#: includes/admin.php:239
+msgid "How often"
+msgstr ""
+
+#: includes/admin.php:243
+msgid "Once a day"
+msgstr ""
+
+#: includes/admin.php:244
+msgid "Twice a day"
+msgstr ""
+
+#: includes/admin.php:245
+msgid "Every hour"
+msgstr ""
+
+#: includes/admin.php:254
+msgid "Time of day"
+msgstr ""
+
+#: includes/admin.php:262
+msgid "Choose a time after your usual upload time."
+msgstr ""
+
+#: includes/admin.php:266
+msgid "Category showcase"
+msgstr ""
+
+#: includes/admin.php:269 includes/blocks.php:101
+msgid "Category"
+msgstr ""
+
+#: includes/admin.php:277
+msgid "Not used"
+msgstr ""
+
+#: includes/admin.php:285
+msgid "Do not list these posts in the main blog feed"
+msgstr ""
+
+#: includes/admin.php:286
+msgid "The posts stay published. In most themes sliders and featured areas still show them, and so do the category page, search and RSS. A post that is also in another category leaves the feed too."
+msgstr ""
+
+#: includes/admin.php:291
+msgid "Colors"
+msgstr ""
+
+#: includes/admin.php:293
+msgid "Play button and beads"
+msgstr ""
+
+#: includes/admin.php:294
+msgid "Newest post and pointer"
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin.php:299
+msgid "Put it on your site"
+msgstr ""
+
+#: includes/admin.php:300
+msgid "In the editor or under Appearance → Widgets, add the block \"Latest channel videos\" or \"Category showcase\". Where blocks are not available, use these shortcodes:"
+msgstr ""
+
+#: includes/blocks.php:67
+msgid "All channels together"
+msgstr ""
+
+#: includes/blocks.php:79
+msgid "The category in the settings"
+msgstr ""
+
+#: includes/blocks.php:92
+msgid "Showcase settings"
+msgstr ""
+
+#: includes/blocks.php:94
+msgid "Which videos"
+msgstr ""
+
+#: includes/blocks.php:95
+msgid "Full videos"
+msgstr ""
+
+#: includes/blocks.php:96
+msgid "Shorts"
+msgstr ""
+
+#: includes/blocks.php:97
+msgid "Everything"
+msgstr ""
+
+#: includes/blocks.php:98
+msgid "How many"
+msgstr ""
+
+#: includes/blocks.php:99
+msgid "Show the title"
+msgstr ""
+
+#: includes/blocks.php:100
+msgid "Show the channel and date"
+msgstr ""
+
+#: includes/blocks.php:102
+msgid "Heading"
+msgstr ""
+
+#: includes/blocks.php:103
+msgid "Look"
+msgstr ""
+
+#: includes/blocks.php:104
+msgid "String of beads"
+msgstr ""
+
+#: includes/blocks.php:105
+msgid "Plain list"
+msgstr ""
+
+#: includes/blocks.php:106
+msgid "Show the \"See all\" link"
+msgstr ""
+
+#: includes/blocks.php:166 includes/render.php:105
+msgid "Choose a category for the showcase."
+msgstr ""
+
+#: includes/render.php:30
+msgid "Open settings"
+msgstr ""
+
+#: includes/render.php:67
+msgid "There is no video to show here yet. Add a channel or check it now."
+msgstr ""
+
+#: includes/render.php:77
+msgid "Play video: %s"
+msgstr ""
+
+#: includes/render.php:116
+msgid "The chosen category has no published posts yet."
+msgstr ""
+
+#: includes/render.php:145
+msgid "See all"
+msgstr ""
+
+#: includes/youtube.php:77
+msgid "This does not look like a YouTube channel. Write it like @channelname or paste the address of the channel page."
+msgstr ""
+
+#: includes/youtube.php:82
+msgid "YouTube did not return a channel with this name. Check the spelling and try again."
+msgstr ""
+
+#: includes/youtube.php:86
+msgid "The channel page opened, but its ID could not be read. Try again with the channel ID, which starts with UC."
+msgstr ""
+
+#: includes/youtube.php:93
+msgid "YouTube did not return a video list for this channel. Try again in a few minutes."
+msgstr ""
+
+#: des-latest-video-showcase.php
+msgid "Shows the newest videos of your YouTube channels and keeps them up to date by itself, without an API key. Can also move one category out of the main blog feed into its own showcase list."
+msgstr ""
+
+#: blocks/showcase/block.json
+msgctxt "block title"
+msgid "Category showcase"
+msgstr ""
+
+#: blocks/showcase/block.json
+msgctxt "block description"
+msgid "The newest posts of one category, with the latest one on top."
+msgstr ""
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "category"
+msgstr ""
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
+
+#: blocks/showcase/block.json
+msgctxt "block keyword"
+msgid "showcase"
+msgstr ""
+
+#: blocks/videos/block.json
+msgctxt "block title"
+msgid "Latest channel videos"
+msgstr ""
+
+#: blocks/videos/block.json
+msgctxt "block description"
+msgid "The newest videos of your YouTube channels. Updates by itself."
+msgstr ""
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "youtube"
+msgstr ""
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: blocks/videos/block.json
+msgctxt "block keyword"
+msgid "channel"
+msgstr ""
